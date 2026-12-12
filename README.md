@@ -35,9 +35,9 @@ Al elegir **Exportar cuestionario** se abre un menú con los dos formatos de sal
 - **Exportar a Hoja de cálculo**: crea una hoja en tu Drive con el título del formulario.
 - **Exportar a formato GIFT (Moodle)**: crea en tu Drive un archivo `.txt` con el sufijo `_Moodle`.
 
-También puedes ejecutarlo desde el editor de Apps Script sin menú: pega el ID del formulario en la constante `FORM_ID` y ejecuta `exportarFormularioAHoja` o `exportarFormularioAGift`.
+También puedes ejecutarlo desde el editor de Apps Script sin menú. En ese caso, **no olvides pegar el ID del formulario** entre las comillas de la constante `FORM_ID` y, después, ejecutar `exportarFormularioAHoja` o `exportarFormularioAGift`. El ID es la parte de la dirección del formulario que va entre `/d/` y `/edit`.
 
-![Menú con las opciones Exportar a Hoja de cálculo y Exportar a formato GIFT (Moodle)](docs/ID_Forms.jpg)
+![Constante FORM_ID en el editor de Apps Script, con el ID del formulario pegado entre comillas](docs/ID_Forms.jpg)
 
 ## Importar en Moodle
 
