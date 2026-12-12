@@ -5,7 +5,7 @@ Script de Google Apps Script que exporta un cuestionario de Google Forms a:
 - una **hoja de cálculo** con cuatro columnas (tipo de pregunta, pregunta, opciones y respuesta correcta);
 - un archivo **.txt en formato GIFT**, listo para importar en el Banco de preguntas de Moodle.
 
-Hay dos modos de ejecutarlo. O bien se instala dentro del propio formulario y añade el menú **Exportar cuestionario** (icono de la pieza de puzle). O bien se ejecuta directamente en Apps Script de Google. 
+Hay **dos modos** de ejecutarlo. O bien se instala dentro del propio formulario y añade el menú **Exportar cuestionario** (icono de la pieza de puzle). O bien se ejecuta directamente en **Apps Script** de Google. 
 
 ## Instalación en Google Forms
 
