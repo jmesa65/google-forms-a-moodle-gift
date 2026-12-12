@@ -14,15 +14,15 @@ Más información: [Exportar cuestionarios de Google Form para Moodle (Educaptic
 1. Abre tu formulario en Google Forms.
 2. Pulsa el menú de tres puntos (⋮) y elige **Apps Script**.
 
-   ![Menú de tres puntos con la opción Apps Script](docs/Menú_Apps_Script.jpg)
+   ![Menú de tres puntos con la opción Apps Script](Menú_Apps_Script.jpg)
 
 3. Borra el contenido del editor y pega el código de [`Code.gs`](Code.gs).
 4. Guarda el proyecto y recarga la página del formulario.
 5. Aparecerá el botón de la pieza de puzle en la barra superior. Al pulsarlo se muestra la opción **Exportar cuestionario**.
 
-   ![Botón de la pieza de puzle en la barra superior](docs/botón_puzle.jpg)
+   ![Botón de la pieza de puzle en la barra superior](botón_puzle.jpg)
 
-   ![Opción Exportar cuestionario bajo el botón de la pieza de puzle](docs/botón_puzle2.jpg)
+   ![Opción Exportar cuestionario bajo el botón de la pieza de puzle](botón_puzle2.jpg)
 
 La primera vez que lo uses, Google pedirá autorización para acceder a Formularios, Hojas de cálculo y Drive. Como es un script propio, se mostrará el aviso de «app no verificada»: elige *Configuración avanzada* y continúa.
 
@@ -30,7 +30,7 @@ La primera vez que lo uses, Google pedirá autorización para acceder a Formular
 
 Al elegir **Exportar cuestionario** se abre un menú con los dos formatos de salida:
 
-![Menú con las opciones Exportar a Hoja de cálculo y Exportar a formato GIFT (Moodle)](docs/botón_puzle3.jpg)
+![Menú con las opciones Exportar a Hoja de cálculo y Exportar a formato GIFT (Moodle)](botón_puzle3.jpg)
 
 - **Exportar a Hoja de cálculo**: crea una hoja en tu Drive con el título del formulario.
 - **Exportar a formato GIFT (Moodle)**: crea en tu Drive un archivo `.txt` con el sufijo `_Moodle`.
