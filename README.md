@@ -13,11 +13,17 @@ Más información: [Exportar cuestionarios de Google Form para Moodle (Educaptic
 
 1. Abre tu formulario en Google Forms.
 2. Pulsa el menú de tres puntos (⋮) y elige **Apps Script**.
+
+   ![Menú de tres puntos con la opción Apps Script](Menú_Apps_Script.jpg)
+
 3. Borra el contenido del editor y pega el código de [`Code.gs`](Code.gs).
 4. Guarda el proyecto y recarga la página del formulario.
-5. Aparecerá el menú **Exportar cuestionario** bajo el icono de Complementos (pieza de puzle).
+5. Aparecerá el botón de la pieza de puzle en la barra superior. Al pulsarlo se muestra la opción **Exportar cuestionario**.
 
-La primera vez que lo uses, Google pedirá autorización para acceder a Formularios, Hojas de cálculo y Drive. Como es un script propio, se mostrará el aviso de «app no verificada»: elige *Configuración avanzada* y continúa.
+   ![Botón de la pieza de puzle en la barra superior](boton-puzle.jpg)
+
+  ![Opción Exportar cuestionario bajo el botón de la pieza de puzle](Boton-puzle2.jpg)
+
 
 ## Uso
 
