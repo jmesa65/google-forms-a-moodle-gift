@@ -14,18 +14,53 @@ Más información: [Exportar cuestionarios de Google Form para Moodle (Educaptic
 1. Abre tu formulario en Google Forms.
 2. Pulsa el menú de tres puntos (⋮) y elige **Apps Script**.
 
-   ![Menú de tres puntos con la opción Apps Script](Menú_Apps_Script.jpg)
+   ![Menú de tres puntos con la opción Apps Script](docs/Menú_Apps_Script.jpg)
 
 3. Borra el contenido del editor y pega el código de [`Code.gs`](Code.gs).
 4. Guarda el proyecto y recarga la página del formulario.
 5. Aparecerá el botón de la pieza de puzle en la barra superior. Al pulsarlo se muestra la opción **Exportar cuestionario**.
 
-   ![Botón de la pieza de puzle en la barra superior](botón_puzle.jpg)
+   ![Botón de la pieza de puzle en la barra superior](docs/botón_puzle.jpg)
 
-  ![Opción Exportar cuestionario bajo el botón de la pieza de puzle](botón_puzle2.jpg)
-  
+   ![Opción Exportar cuestionario bajo el botón de la pieza de puzle](docs/botón_puzle2.jpg)
+
+La primera vez que lo uses, Google pedirá autorización para acceder a Formularios, Hojas de cálculo y Drive. Como es un script propio, se mostrará el aviso de «app no verificada»: elige *Configuración avanzada* y continúa.
+
 ## Uso
 
 Al elegir **Exportar cuestionario** se abre un menú con los dos formatos de salida:
 
-![Menú con las opciones Exportar a Hoja de cálculo y Exportar a formato GIFT (Moodle)](botón_puzle3.jpg)
+![Menú con las opciones Exportar a Hoja de cálculo y Exportar a formato GIFT (Moodle)](docs/botón_puzle3.jpg)
+
+- **Exportar a Hoja de cálculo**: crea una hoja en tu Drive con el título del formulario.
+- **Exportar a formato GIFT (Moodle)**: crea en tu Drive un archivo `.txt` con el sufijo `_Moodle`.
+
+También puedes ejecutarlo desde el editor de Apps Script sin menú: pega el ID del formulario en la constante `FORM_ID` y ejecuta `exportarFormularioAHoja` o `exportarFormularioAGift`.
+
+## Importar en Moodle
+
+Banco de preguntas > Importar > formato **GIFT** > codificación **UTF-8**. Las líneas que empiezan por `// REVISAR` indican preguntas que requieren intervención manual.
+
+## Tipos de pregunta
+
+| Tipo en Google Forms | Hoja de cálculo | GIFT |
+|---|---|---|
+| Opción múltiple y lista desplegable | Opciones y respuesta correcta | Pregunta de opción múltiple |
+| Casillas de verificación | Opciones y respuestas correctas | Respuesta múltiple con pesos |
+| Párrafo | Respuesta abierta | Ensayo |
+| Respuesta corta | Respuesta abierta | Ensayo (a revisar) |
+| Cuadrículas | Filas y columnas | Plantilla comentada (a revisar) |
+| Otros (escala, fecha, hora...) | N/A | Omitida (comentario) |
+
+## Limitaciones
+
+- Para leer las respuestas correctas, el formulario debe estar en **modo cuestionario**.
+- Apps Script no permite leer las respuestas correctas de las **cuadrículas** ni de las preguntas de **respuesta corta**.
+- Con más de 10 opciones correctas o incorrectas en una pregunta de respuesta múltiple, Moodle podría rechazar los pesos calculados.
+- Cada ejecución crea un archivo nuevo en la raíz de tu Drive.
+
+## Créditos y licencia
+
+Autor: Joaquín Mesa ([Educaptic](https://educaptic.wordpress.com/)). La primera versión del script surgió de una conversación con ChatGPT y fue revisada por Fran Melendo; versiones posteriores se desarrollaron con ayuda de Claude y otras herramientas de inteligencia artificial, y el autor las revisó y probó.
+
+Licencia: [GNU Affero General Public License v3.0](LICENSE).
