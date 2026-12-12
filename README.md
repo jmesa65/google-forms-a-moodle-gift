@@ -67,6 +67,6 @@ Banco de preguntas > Importar > formato **GIFT** > codificación **UTF-8**. Las 
 
 ## Créditos y licencia
 
-Autor: Joaquín Mesa ([Educaptic](https://educaptic.wordpress.com/)). La primera versión del script surgió de una conversación con ChatGPT y fue revisada por Fran Melendo; versiones posteriores se desarrollaron con ayuda de Claude y otras herramientas de inteligencia artificial, y el autor las revisó y probó.
+Autor: Joaquín Mesa ([Educaptic](https://educaptic.wordpress.com/2024/12/24/exportar-cuestionarios-de-google-form-para-moodle/)). La primera versión del script surgió de una conversación con ChatGPT y fue revisada por Fran Melendo; versiones posteriores se desarrollaron con ayuda de Claude y otras herramientas de inteligencia artificial, y el autor las revisó y probó.
 
 Licencia: [GNU Affero General Public License v3.0](LICENSE).
