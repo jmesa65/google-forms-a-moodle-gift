@@ -1,15 +1,13 @@
-# Google Forms a Moodle (hoja de cálculo y GIFT)
+////////# Google Forms a Moodle (hoja de cálculo y GIFT)
 
 Script de Google Apps Script que exporta un cuestionario de Google Forms a:
 
 - una **hoja de cálculo** con cuatro columnas (tipo de pregunta, pregunta, opciones y respuesta correcta);
 - un archivo **.txt en formato GIFT**, listo para importar en el Banco de preguntas de Moodle.
 
-Se instala dentro del propio formulario y añade el menú **Exportar cuestionario** (icono de la pieza de puzle).
+Hay dos modos de ejecutarlo. O bien se instala dentro del propio formulario y añade el menú **Exportar cuestionario** (icono de la pieza de puzle). O bien se ejecuta directamente en Apps Script de Google. 
 
-Más información: [Exportar cuestionarios de Google Form para Moodle (Educaptic)](https://educaptic.wordpress.com/2024/12/24/exportar-cuestionarios-de-google-form-para-moodle/).
-
-## Instalación
+## Instalación en Google Forms
 
 1. Abre tu formulario en Google Forms.
 2. Pulsa el menú de tres puntos (⋮) y elige **Apps Script**.
