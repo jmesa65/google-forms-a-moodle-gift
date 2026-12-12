@@ -20,9 +20,10 @@ Más información: [Exportar cuestionarios de Google Form para Moodle (Educaptic
 4. Guarda el proyecto y recarga la página del formulario.
 5. Aparecerá el botón de la pieza de puzle en la barra superior. Al pulsarlo se muestra la opción **Exportar cuestionario**.
 
-   ![Botón de la pieza de puzle en la barra superior](Botón-puzle.jpg)
+   ![Botón de la pieza de puzle en la barra superior](Botón puzle.jpg)
 
-  ![Opción Exportar cuestionario bajo el botón de la pieza de puzle](Botón-puzle2.jpg)
+  ![Opción Exportar cuestionario bajo el botón de la pieza de puzle](Botón puzle2.jpg)
+  ![Opción Exportar cuestionario bajo el botón de la pieza de puzle](Botón puzle3.jpg)
 
 
 ## Uso
