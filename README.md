@@ -1,4 +1,4 @@
-////////# Google Forms a Moodle (hoja de cálculo y GIFT)
+# Google Forms a Moodle (hoja de cálculo y GIFT)
 
 Script de Google Apps Script que exporta un cuestionario de Google Forms a:
 
