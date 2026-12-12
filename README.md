@@ -28,4 +28,4 @@ Más información: [Exportar cuestionarios de Google Form para Moodle (Educaptic
 
 Al elegir **Exportar cuestionario** se abre un menú con los dos formatos de salida:
 
-![Menú con las opciones Exportar a Hoja de cálculo y Exportar a formato GIFT (Moodle)](docs/Boton-puzle3.jpg)
+![Menú con las opciones Exportar a Hoja de cálculo y Exportar a formato GIFT (Moodle)](botón_puzle3.jpg)
